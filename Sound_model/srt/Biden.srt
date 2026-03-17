@@ -1,0 +1,516 @@
+1
+00:00:00,031 --> 00:00:05,939
+My fellow Americans, I'm speaking to you tonight from behind the Resolute Desk in the Oval Office.
+
+2
+00:00:07,201 --> 00:00:13,489
+In this sacred space, I'm surrounded by portraits of extraordinary American presidents.
+
+3
+00:00:13,509 --> 00:00:16,914
+Thomas Jefferson wrote the immortal words that guide this nation.
+
+4
+00:00:17,915 --> 00:00:22,762
+George Washington showed us presidents are not kings.
+
+5
+00:00:22,782 --> 00:00:26,427
+Abraham Lincoln, who implored us to reject malice,
+
+6
+00:00:27,217 --> 00:00:30,482
+Franklin Roosevelt, who inspired us to reject fear.
+
+7
+00:00:32,625 --> 00:00:35,810
+I revere this office, but I love my country more.
+
+8
+00:00:36,912 --> 00:00:39,376
+It's been the honor of my life to serve as your president.
+
+9
+00:00:41,239 --> 00:00:50,954
+But in the defense of democracy, which is at stake, I think is more important than any title, I draw strength and I find joy in working for the American people.
+
+10
+00:00:52,196 --> 00:00:53,578
+But this sacred task
+
+11
+00:00:54,689 --> 00:00:56,591
+of perfecting our union.
+
+12
+00:00:56,611 --> 00:00:57,432
+It's not about me.
+
+13
+00:00:57,912 --> 00:01:02,797
+It's about you, your families, your futures.
+
+14
+00:01:02,817 --> 00:01:05,520
+It's about we, the people.
+
+15
+00:01:05,560 --> 00:01:06,621
+We can never forget that.
+
+16
+00:01:07,782 --> 00:01:08,583
+And I never have.
+
+17
+00:01:10,605 --> 00:01:14,989
+I've made it clear that I believe America is at an inflection point.
+
+18
+00:01:15,009 --> 00:01:23,818
+One of those rare moments in history when the decisions we make now will determine our fate of our nation and the world for decades to come.
+
+19
+00:01:24,946 --> 00:01:33,878
+America's gonna have to choose between moving forward or backward, between hope and hate, between unity and division.
+
+20
+00:01:35,480 --> 00:01:42,689
+We have to decide, do we still believe in honesty, decency, respect, freedom, justice, and democracy?
+
+21
+00:01:44,472 --> 00:01:45,553
+In this moment,
+
+22
+00:01:46,411 --> 00:01:51,436
+We can see those we disagree with not as enemies, but as fellow Americans.
+
+23
+00:01:51,696 --> 00:01:53,378
+Can we do that?
+
+24
+00:01:53,398 --> 00:01:57,382
+Does character in public life still matter?
+
+25
+00:01:57,402 --> 00:02:01,686
+I believe I know the answer to these questions, because I know you, the American people.
+
+26
+00:02:02,887 --> 00:02:07,812
+And I know this, we are a great nation because we are good people.
+
+27
+00:02:09,513 --> 00:02:14,578
+When you elect me to this office, I promise to always level with you.
+
+28
+00:02:15,250 --> 00:02:24,043
+To tell you the truth, and the truth, the sacred cause of this country is larger than any one of us.
+
+29
+00:02:24,063 --> 00:02:33,017
+And those of us who cherish that cause, cherish it so much, a cause of American democracy itself, must unite to protect it.
+
+30
+00:02:34,579 --> 00:02:42,130
+You know, in recent weeks, it's become clear to me that I need to unite my party in this critical endeavor.
+
+31
+00:02:42,150 --> 00:02:44,734
+I believe, I reckon as president,
+
+32
+00:02:45,490 --> 00:02:52,922
+my leadership in the world, my vision for America's future, all merited a second term.
+
+33
+00:02:52,942 --> 00:02:58,832
+But nothing, nothing can come in the way of saving our democracy.
+
+34
+00:02:58,852 --> 00:03:00,215
+That includes personal ambition.
+
+35
+00:03:01,777 --> 00:03:07,787
+So I've decided the best way forward is to pass the torch to a new generation.
+
+36
+00:03:07,807 --> 00:03:09,490
+That's the best way to unite our nation.
+
+37
+00:03:11,343 --> 00:03:15,548
+You know, there is a time and a place for long years of experience in public life.
+
+38
+00:03:16,749 --> 00:03:22,395
+There's also a time and a place for new voices, fresh voices, yes, younger voices.
+
+39
+00:03:23,637 --> 00:03:25,359
+And that time and place is now.
+
+40
+00:03:27,601 --> 00:03:31,546
+Over the next six months, I'll be focused on doing my job as president.
+
+41
+00:03:32,727 --> 00:03:38,093
+That means I'll continue to lower costs for hardworking families, grow our economy,
+
+42
+00:03:38,714 --> 00:03:45,645
+I'll keep defending our personal freedoms and our civil rights from the right to vote to the right to choose.
+
+43
+00:03:45,665 --> 00:03:55,059
+I'll keep calling out hate and extremism, make it clear there is no place, no place in America for political violence or any violence ever, period.
+
+44
+00:03:56,822 --> 00:04:02,310
+I'm gonna keep speaking out to protect our kids from gun violence.
+
+45
+00:04:02,330 --> 00:04:05,515
+Our planet from climate crisis is the existential threat.
+
+46
+00:04:06,727 --> 00:04:12,915
+I will keep fighting for my cancer moonshot so we can end cancer as we know it because we can do it.
+
+47
+00:04:14,678 --> 00:04:21,467
+I'm going to call for Supreme Court reform because this is critical to our democracy, Supreme Court reform.
+
+48
+00:04:23,009 --> 00:04:31,080
+You know, I will keep working to ensure America remains strong, secure, and the leader of the free world.
+
+49
+00:04:32,275 --> 00:04:39,863
+I'm the first president in this century to report to the American people that the United States is not at war anywhere in the world.
+
+50
+00:04:41,725 --> 00:04:48,512
+We'll keep rallying a coalition of proud nations to stop Putin from taking over Ukraine, doing more damage.
+
+51
+00:04:49,393 --> 00:04:55,739
+We'll keep NATO stronger, and I'll make it more powerful and more united than any time in all of our history.
+
+52
+00:04:56,801 --> 00:05:00,344
+I'll keep doing the same for our allies in the Pacific.
+
+53
+00:05:00,364 --> 00:05:02,046
+You know, when I came to office,
+
+54
+00:05:02,515 --> 00:05:08,084
+conventional wisdom was that China would inevitably surpass the United States.
+
+55
+00:05:09,546 --> 00:05:10,648
+That's not the case anymore.
+
+56
+00:05:12,371 --> 00:05:22,106
+And I'm going to keep working to end the war in Gaza, bring home all the hostages, and bring peace and security to the Middle East and end this war.
+
+57
+00:05:22,126 --> 00:05:27,595
+We're also working around the clock to bring home Americans being unjustly detained all around the world.
+
+58
+00:05:28,992 --> 00:05:34,338
+You know, we've come so far since my inauguration.
+
+59
+00:05:34,358 --> 00:05:43,349
+On that day, I told you as a student that we're stood in a winter of peril and winter of possibilities.
+
+60
+00:05:43,369 --> 00:05:46,572
+Peril of possibilities.
+
+61
+00:05:46,692 --> 00:05:50,597
+We were in the grip of the worst pandemic in the century.
+
+62
+00:05:50,617 --> 00:05:52,779
+The worst economic crisis since the Great Depression.
+
+63
+00:05:54,141 --> 00:05:57,565
+The worst attack on our democracy since the Civil War.
+
+64
+00:05:58,912 --> 00:06:01,615
+We came together as Americans.
+
+65
+00:06:01,635 --> 00:06:03,197
+We got through it.
+
+66
+00:06:03,217 --> 00:06:05,801
+We emerged stronger, more prosperous, and more secure.
+
+67
+00:06:06,842 --> 00:06:12,429
+Today, we have the strongest economy in the world, creating nearly 16 million new jobs a record.
+
+68
+00:06:12,449 --> 00:06:13,730
+Wages are up.
+
+69
+00:06:13,750 --> 00:06:15,192
+Inflation continues to come down.
+
+70
+00:06:16,013 --> 00:06:19,097
+The racial wealth gap is the lowest it's been in 20 years.
+
+71
+00:06:19,803 --> 00:06:24,528
+We're literally rebuilding our entire nation, urban, suburban, rural, tribal communities.
+
+72
+00:06:25,369 --> 00:06:27,031
+Manufacturing has come back to America.
+
+73
+00:06:27,812 --> 00:06:31,215
+We're leading the world again in chips and science and innovation.
+
+74
+00:06:32,537 --> 00:06:37,863
+We finally beat Big Pharma after all these years to lower the cost of prescription drugs for seniors.
+
+75
+00:06:38,824 --> 00:06:43,929
+And I'm going to keep fighting to make sure we lower the cost for everyone, not just seniors.
+
+76
+00:06:43,949 --> 00:06:47,413
+More people have health care today in America than ever before.
+
+77
+00:06:47,933 --> 00:06:54,804
+And I signed one of the most significant laws helping millions of veterans and their families who were exposed to toxic materials.
+
+78
+00:06:56,687 --> 00:07:02,817
+You know, most significant climate law ever, ever in the history of the world.
+
+79
+00:07:02,837 --> 00:07:05,041
+The first major gun safety law in 30 years.
+
+80
+00:07:06,123 --> 00:07:10,450
+Today, the violent crime rate is at a 50-year low.
+
+81
+00:07:11,431 --> 00:07:13,114
+We're also securing our border.
+
+82
+00:07:14,090 --> 00:07:19,656
+border crossings are lower today than when the previous administration left office.
+
+83
+00:07:19,676 --> 00:07:24,421
+I've kept my commitment to appoint the first black woman to the Supreme Court of the United States of America.
+
+84
+00:07:25,422 --> 00:07:32,951
+I also kept my commitment to have an administration that looks like America and be a president for all Americans.
+
+85
+00:07:32,971 --> 00:07:36,154
+That's what I've done.
+
+86
+00:07:36,174 --> 00:07:42,561
+I ran for president four years ago because I believed and still do that the soul of America was at stake.
+
+87
+00:07:43,435 --> 00:07:45,457
+The very nature of who we are was at stake.
+
+88
+00:07:46,539 --> 00:07:47,440
+And that's still the case.
+
+89
+00:07:49,122 --> 00:07:57,792
+America's an idea, an idea stronger than any army, bigger than any ocean, more powerful than any dictator or tyrant.
+
+90
+00:07:58,653 --> 00:08:01,177
+It's the most powerful idea in the history of the world.
+
+91
+00:08:02,318 --> 00:08:06,143
+That idea is that we hold these truths to be self-evident.
+
+92
+00:08:06,163 --> 00:08:07,324
+We're all created equal.
+
+93
+00:08:07,965 --> 00:08:09,987
+In Dahlberg, there are certain inalienable rights.
+
+94
+00:08:10,828 --> 00:08:13,071
+Life, liberty, pursuit of happiness.
+
+95
+00:08:14,418 --> 00:08:19,303
+We've never fully lived up to it, to this sacred idea, but we've never walked away from it either.
+
+96
+00:08:20,524 --> 00:08:25,468
+And I do not believe the American people will walk away from it now.
+
+97
+00:08:25,488 --> 00:08:29,892
+In just a few months, the American people will choose the course of America's future.
+
+98
+00:08:31,133 --> 00:08:31,954
+I made my choice.
+
+99
+00:08:33,356 --> 00:08:34,457
+I've made my views known.
+
+100
+00:08:36,158 --> 00:08:38,560
+I'd like to thank our great Vice President Kamala Harris.
+
+101
+00:08:39,802 --> 00:08:42,484
+She's experienced, she's tough, she's capable.
+
+102
+00:08:43,342 --> 00:08:48,748
+She's been an incredible partner to me and a leader for our country.
+
+103
+00:08:48,768 --> 00:08:51,791
+Now the choice is up to you, the American people.
+
+104
+00:08:51,811 --> 00:09:03,945
+When you make that choice, remember the words of Benjamin Franklin hanging on my wall here in the Oval Office, alongside the bust of Dr. King and Rosa Parks and Cesar Chavez.
+
+105
+00:09:03,965 --> 00:09:11,273
+When Ben Franklin was asked, as he emerged from the convention going on,
+
+106
+00:09:11,945 --> 00:09:23,041
+Whether the founders have given America a monarchy or republic, Franklin's response was, a republic, if you can keep it.
+
+107
+00:09:23,061 --> 00:09:25,865
+A republic, if you can keep it.
+
+108
+00:09:25,885 --> 00:09:29,571
+Whether we keep our republic is now in your hands.
+
+109
+00:09:29,591 --> 00:09:36,361
+My fellow Americans, it's been the privilege of my life to serve this nation for over 50 years.
+
+110
+00:09:36,381 --> 00:09:40,146
+Nowhere else on earth could a kid with a stutter
+
+111
+00:09:40,750 --> 00:09:50,179
+from modest beginnings in Scranton, Pennsylvania, Claremont, Delaware, one day sit behind the Resolute Desk in the Oval Office as President of the United States.
+
+112
+00:09:50,199 --> 00:09:52,461
+But here I am.
+
+113
+00:09:52,481 --> 00:09:53,903
+That's what's so special about America.
+
+114
+00:09:54,944 --> 00:10:05,014
+We're a nation of promise and possibilities, of dreamers and doers, of ordinary Americans doing extraordinary things.
+
+115
+00:10:05,034 --> 00:10:09,458
+I've given my heart and my soul to our nation, like so many others.
+
+116
+00:10:10,113 --> 00:10:15,640
+I've been blessed a million times in return with the love and support of the American people.
+
+117
+00:10:17,042 --> 00:10:22,069
+I hope you have some idea how grateful I am to all of you.
+
+118
+00:10:22,089 --> 00:10:28,397
+The great thing about America is here kings and dictators do not rule, the people do.
+
+119
+00:10:30,259 --> 00:10:31,581
+History is in your hands.
+
+120
+00:10:32,562 --> 00:10:33,824
+The power is in your hands.
+
+121
+00:10:34,825 --> 00:10:37,048
+The idea of America lies in your hands.
+
+122
+00:10:38,497 --> 00:10:40,720
+You just have to keep faith, keep the faith.
+
+123
+00:10:41,281 --> 00:10:42,923
+And remember who we are.
+
+124
+00:10:42,943 --> 00:10:44,626
+We're the United States of America.
+
+125
+00:10:45,307 --> 00:10:49,934
+And there's simply nothing, nothing beyond our capacity when we do it together.
+
+126
+00:10:51,275 --> 00:10:54,100
+So let's act together, preserve our democracy.
+
+127
+00:10:55,161 --> 00:10:56,924
+God bless you all.
+
+128
+00:10:56,944 --> 00:10:58,085
+May God protect our troops.
+
+129
+00:10:59,027 --> 00:10:59,307
+Thank you.
+

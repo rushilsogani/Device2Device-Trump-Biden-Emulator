@@ -1,0 +1,45 @@
+wavs/Trump_0.wav|maɪ fˈɛloʊ ɐmˈɛɹɪkənz, aɪ wˈɔnt tə spˈiːk tə juː tənˈaɪt ɐbˌaʊt ðə tɹˈʌblɪŋ ᵻvˈɛnts ʌvðə pˈæst wˈiːk.|0
+wavs/Trump_1.wav|æz aɪ hæv sˈɛd, ðɪ ɪŋkˈɜːʃən ʌvðə jˈuː.ˈɛs. kˈæpɪɾəl stɹˈʌk æt ðə vˈɛɹi hˈɑːɹt ʌv ˌaʊɚ ɹᵻpˈʌblɪk.|0
+wavs/Trump_2.wav|ɪɾ ˈæŋɡɚd ænd ɐpˈɔːld mˈɪliənz ʌv ɐmˈɛɹɪkənz əkɹˌɑːs ðə pəlˈɪɾɪkəl spˈɛktɹəm.|0
+wavs/Trump_3.wav|aɪ wˈɔnt təbi vˈɛɹi klˈɪɹ.|0
+wavs/Trump_4.wav|aɪ ʌnᵻkwˈɪvəkəli kəndˈɛm ðə vˈaɪələns ðæt wiː sˈɔː lˈæst wˈiːk.|0
+wavs/Trump_5.wav|vˈaɪələns ænd vˈændəlˌɪzəm hæv ˌæbsəlˈuːtli nˈoʊ plˈeɪs ɪn ˌaʊɚ kˈʌntɹi ænd nˈoʊ plˈeɪs ɪn ˌaʊɚ mˈuːvmənt.|0
+wavs/Trump_6.wav|mˌeɪkɪŋ ɐmˈɛɹɪkə ɡɹˈeɪt ɐɡˈɛn hɐz ˈɔːlweɪz bˌɪn ɐbˌaʊt dᵻfˈɛndɪŋ ðə ɹˈuːl ʌv lˈɔː, səpˈoːɹɾɪŋ ðə mˈɛn ænd wˈɪmɪn ʌv lˈɔː ɛnfˈoːɹsmənt, ænd ʌphˈoʊldɪŋ ˌaʊɚ nˈeɪʃənz mˈoʊst sˈeɪkɹɪd tɹɐdˈɪʃənz ænd vˈæljuːz.|0
+wavs/Trump_7.wav|mˈɑːb vˈaɪələns ɡoʊz ɐɡˈɛnst ˈɛvɹɪθˌɪŋ aɪ bᵻlˈiːv ɪn ænd ˈɛvɹɪθˌɪŋ ˌaʊɚ mˈuːvmənt stˈændz fɔːɹ.|0
+wavs/Trump_8.wav|nˈoʊ tɹˈuː səpˈoːɹɾɚɹ ʌv mˈaɪn kʊd ˈɛvɚɹ ɛndˈoːɹs pəlˈɪɾɪkəl vˈaɪələns.|0
+wavs/Trump_9.wav|nˈoʊ tɹˈuː səpˈoːɹɾɚɹ ʌv mˈaɪn kʊd ˈɛvɚ dˌɪsɹɪspˈɛkt lˈɔː ɛnfˈoːɹsmənt ɔːɹ ˌaʊɚ ɡɹˈeɪt ɐmˈɛɹɪkən flˈæɡ.|0
+wavs/Trump_10.wav|nˈoʊ tɹˈuː səpˈoːɹɾɚɹ ʌv mˈaɪn kʊd ˈɛvɚ θɹˈɛʔn̩ ɔːɹ hɚɹˈæs ðɛɹ fˈɛloʊ ɐmˈɛɹɪkənz.|0
+wavs/Trump_11.wav|ɪf juː dˈuː ˌɛni ʌv ðiːz θˈɪŋz, juː ɑːɹ nˌɑːt səpˈoːɹɾɪŋ ˌaʊɚ mˈuːvmənt, juː ɑːɹ ɐtˈækɪŋ ɪt, ænd juː ɑːɹ ɐtˈækɪŋ ˌaʊɚ kˈʌntɹi.|0
+wavs/Trump_12.wav|wiː kænˈɑːt tˈɑːlɚɹˌeɪt ɪt.|0
+wavs/Trump_13.wav|tɹˈædʒɪkli ˌoʊvɚ ðə kˈoːɹs ʌvðə pˈæst jˈɪɹ, mˌeɪd sˌoʊ dˈɪfɪkəlt bɪkˈʌz ʌv kˈɑːvɪd nˈaɪntiːn.|0
+wavs/Trump_14.wav|wiː hæv sˈiːn pəlˈɪɾɪkəl vˈaɪələns spˈaɪɚɹəl ˌaʊɾəv kəntɹˈoʊl.|0
+wavs/Trump_15.wav|wiː hæv sˈiːn tˈuː mɛni ɹˈaɪəts, tˈuː mɛni mˈɑːbz, tˈuː mɛni ˈækts ʌv ɪntˌɪmɪdˈeɪʃən ænd dᵻstɹˈʌkʃən.|0
+wavs/Trump_16.wav|ɪt mˈʌst stˈɑːp.|0
+wavs/Trump_17.wav|wˈɛðɚ juː ɑːɹ ɔnðə ɹˈaɪt ɔːɹ ɔnðə lˈɛft, ɐ dˈɛməkɹˌæt ɔːɹ ɐ ɹᵻpˈʌblɪkən,|0
+wavs/Trump_18.wav|ðɛɹ ɪz nˈɛvɚɹ ɐ dʒˌʌstɪfɪkˈeɪʃən fɔːɹ vˈaɪələns.|0
+wavs/Trump_19.wav|nˈoʊ ɛkskjˈuːsᵻz. nˈoʊ ɛksˈɛpʃənz.|0
+wavs/Trump_20.wav|ɐmˈɛɹɪkə ɪz ɐ nˈeɪʃən ʌv lˈɔːz.|0
+wavs/Trump_21.wav|ðoʊz hˌuː ɛŋɡˈeɪdʒd ɪnðɪ ɐtˈæks lˈæst wˈiːk wɪl biː bɹˈɔːt tə dʒˈʌstɪs.|0
+wavs/Trump_22.wav|nˈaʊ aɪɐm ˈæskɪŋ ˈɛvɹɪwˌʌn hˌuː hɐz ˈɛvɚ bᵻlˈiːvd ɪn ˌaʊɚɹ ɐdʒˈɛndə təbi θˈɪŋkɪŋ ʌv wˈeɪz tʊ ˈiːz tˈɛnʃənz|0
+wavs/Trump_23.wav|kˈɑːm tˈɛmpɚz, ænd hˈɛlp tə pɹəmˈoʊt pˈiːs ɪn ˌaʊɚ kˈʌntɹi.|0
+wavs/Trump_24.wav|ðɛɹ hɐzbɪn ɹᵻpˈoːɹɾɪŋ ðæt ɐdˈɪʃənəl dˌɛmənstɹˈeɪʃənz ɑːɹ bˌiːɪŋ plˈænd ɪnðə kˈʌmɪŋ dˈeɪz, bˈoʊθ hˈɪɹ ɪn wˈɑːʃɪŋtən ænd əkɹˌɑːs ðə kˈʌntɹi.|0
+wavs/Trump_25.wav|aɪ hɐvbɪn bɹˈiːft baɪ ðə jˈuː.ˈɛs. sˈiːkɹᵻt sˈɜːvɪs ɔnðə pətˈɛnʃəl θɹˈɛts.|0
+wavs/Trump_26.wav|ˈɛvɹi ɐmˈɛɹɪkən dɪzˈɜːvz tə hæv ðɛɹ vˈɔɪs hˈɜːd ɪn ɐ ɹᵻspˈɛktfəl ænd pˈiːsfəl wˈeɪ.|0
+wavs/Trump_27.wav|ðæt ɪz jʊɹ fˈɜːst ɐmˈɛndmənt ɹˈaɪt.|0
+wavs/Trump_28.wav|bˌʌt aɪ kænˈɑːt ˈɛmfɐsˌaɪz ðæt ðɛɹ mˈʌst biː nˈoʊ vˈaɪələns, nˈoʊ lˈɔːbɹeɪkɪŋ, ænd nˈoʊ vˈændəlˌɪzəm ʌv ˌɛni kˈaɪnd.|0
+wavs/Trump_29.wav|ˈɛvɹɪwˌʌn mˈʌst fˈɑːloʊ ˌaʊɚ lˈɔːz ænd oʊbˈeɪ ðɪ ɪnstɹˈʌkʃənz ʌv lˈɔː ɛnfˈoːɹsmənt.|0
+wavs/Trump_30.wav|aɪ hæv dᵻɹˈɛktᵻd fˈɛdɚɹəl ˈeɪdʒənsiz tə jˈuːz ˈɔːl nˈɛsᵻsɚɹi ɹᵻsˈoːɹsᵻz|0
+wavs/Trump_31.wav|tə meɪntˈeɪn ˈɔːɹdɚ.|0
+wavs/Trump_32.wav|ɪn wˈɑːʃɪŋtən, dˈiː.sˈiː., wiː ɑːɹ bɹˈɪŋɪŋ ɪn θˈaʊzəndz ʌv nˈæʃənəl ɡˈɑːɹd mˈɛmbɚz tə sᵻkjˈʊɹ ðə sˈɪɾi ænd ɛnʃˈʊɹ ðˌæɾə tɹænsˈɪʃən kæn əkˈɜː sˈeɪfli ænd wɪðˌaʊt ˈɪnsɪdənt.|0
+wavs/Trump_33.wav|lˈaɪk ˈɔːl ʌv juː, aɪ wʌz ʃˈɑːkt ænd dˈiːpli sˈædənd baɪ ðə kɐlˈæmᵻɾi æt ðə kˈæpɪɾəl lˈæst wˈiːk.|0
+wavs/Trump_34.wav|aɪ wˈɔnt tə θˈæŋk ðə hˈʌndɹɪdz ʌv mˈɪliənz ʌv ɪŋkɹˈɛdɪbəl ɐmˈɛɹɪkən sˈɪɾɪzənz hˌuː hæv ɹᵻspˈɑːndᵻd tə ðɪs mˈoʊmənt wɪð kˈɑːm, mˌɑːdɚɹˈeɪʃən, ænd ɡɹˈeɪs.|0
+wavs/Trump_35.wav|wiː wɪl ɡɛt θɹuː ðɪs tʃˈælɪndʒ dʒˈʌst lˈaɪk wiː ˈɔːlweɪz dˈuː.|0
+wavs/Trump_36.wav|aɪ ˈɔːlsoʊ wˈɔnt tə sˈeɪ ɐ fjˈuː wˈɜːdz ɐbˌaʊt ðɪ ʌnpɹˈɛsᵻdəntᵻd ɐsˈɔlt ˌɔn fɹˈiː spˈiːtʃ wiː hæv sˈiːn ɪn ɹˈiːsənt dˈeɪz.|0
+wavs/Trump_37.wav|ðiːz ɑːɹ tˈɛns ænd dˈɪfɪkəlt tˈaɪmz.|0
+wavs/Trump_38.wav|ðɪ ˈɛfɚts tə sˈɛnsɚ, kˈænsəl, ænd blˈæklɪst ˌaʊɚ fˈɛloʊ sˈɪɾɪzənz ɑːɹ ɹˈɔŋ, ænd ðeɪ ɑːɹ dˈeɪndʒɚɹəs.|0
+wavs/Trump_39.wav|wˌʌt ɪz nˈiːdᵻd nˈaʊ ɪz fɔːɹ ˌʌs tə lˈɪsən tə wˈʌn ɐnˈʌðɚ, nˌɑːt tə sˈaɪləns wˈʌn ɐnˈʌðɚ.|0
+wavs/Trump_40.wav|ˈɔːl ʌv ˌʌs kæn tʃˈuːz, baɪ ˌaʊɚɹ ˈækʃənz, tə ɹˈaɪz əbˌʌv ðə ɹˈæŋkɚ ænd fˈaɪnd kˈɑːmən ɡɹˈaʊnd ænd ʃˈɛɹd pˈɜːpəs.|0
+wavs/Trump_41.wav|wiː mˈʌst fˈoʊkəs ˌɔn ɐdvˈænsɪŋ ðɪ ˈɪntɹɛsts ʌvðə hˈoʊl nˈeɪʃən, dᵻlˈɪvɚɹɪŋ ðə mˈɪɹəkəl væksˈiːnz, dᵻfˈiːɾɪŋ ðə pændˈɛmɪk, ɹᵻbˈɪldɪŋ ðɪ ɪkˈɑːnəmi, pɹətˈɛktɪŋ ˌaʊɚ nˈæʃənəl sᵻkjˈʊɹɹᵻɾi, ænd ʌphˈoʊldɪŋ ðə ɹˈuːl ʌv lˈɔː.|0
+wavs/Trump_42.wav|tədˈeɪ, aɪɐm kˈɔːlɪŋ ˌɔn ˈɔːl ɐmˈɛɹɪkənz tʊ ˌoʊvɚkˈʌm ðə pˈæʃənz ʌvðə mˈoʊmənt ænd dʒˈɔɪn təɡˌɛðɚɹ æz wˈʌn ɐmˈɛɹɪkən pˈiːpəl.|0
+wavs/Trump_43.wav|lˈɛt ˌʌs tʃˈuːz tə mˈuːv fˈɔːɹwɚd juːnˈaɪɾᵻd fɚðə ɡˈʊd ʌv ˌaʊɚ fˈæmɪliz, ˌaʊɚ kəmjˈuːnᵻɾiz, ænd ˌaʊɚ kˈʌntɹi.|0
+wavs/Trump_44.wav|θˈæŋk juː, ɡˈɑːd blˈɛs juː, ænd ɡˈɑːd blˈɛs ɐmˈɛɹɪkə.|0

@@ -1,0 +1,29 @@
+# Secrets
+keys.py
+keys.docx
+.env
+.env.*
+
+# Python cache / notebook checkpoints
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local downloads
+*.deb
+*.deb.*
+
+# Local release packaging output
+release-assets/
+
+# Generated demo audio
+temp_debate_*.wav
+
+# Model checkpoints
+*.pth

@@ -1,0 +1,100 @@
+INFO:2026-02-20 16:02:58,489: Epoch [1/20], Step [10/18], Loss: 0.31644, Disc Loss: 4.00570, Dur Loss: 0.97117, CE Loss: 0.05349, Norm Loss: 0.45966, F0 Loss: 1.83539, LM Loss: 1.71220, Gen Loss: 3.54797, Sty Loss: 0.00000, Diff Loss: 0.00000, DiscLM Loss: 0.00000, GenLM Loss: 0.00000, SLoss: 0.00000, S2S Loss: 0.15695, Mono Loss: 0.04927
+INFO:2026-02-20 16:03:18,978: Validation loss: 0.341, Dur loss: 0.742, F0 loss: 1.177
+
+
+
+INFO:2026-02-20 16:03:35,931: Epoch [2/20], Step [10/18], Loss: 0.28451, Disc Loss: 3.99510, Dur Loss: 0.80761, CE Loss: 0.03938, Norm Loss: 1.01720, F0 Loss: 1.66916, LM Loss: 1.65934, Gen Loss: 2.89113, Sty Loss: 0.00000, Diff Loss: 0.00000, DiscLM Loss: 0.00000, GenLM Loss: 0.00000, SLoss: 0.00000, S2S Loss: 0.22000, Mono Loss: 0.08906
+INFO:2026-02-20 16:03:50,803: Validation loss: 0.341, Dur loss: 0.692, F0 loss: 1.222
+
+
+
+INFO:2026-02-20 16:04:07,971: Epoch [3/20], Step [10/18], Loss: 0.28992, Disc Loss: 3.94084, Dur Loss: 0.66523, CE Loss: 0.03154, Norm Loss: 0.38406, F0 Loss: 0.74119, LM Loss: 1.34065, Gen Loss: 3.62874, Sty Loss: 0.00000, Diff Loss: 0.00000, DiscLM Loss: 0.00000, GenLM Loss: 0.00000, SLoss: 0.00000, S2S Loss: 0.15600, Mono Loss: 0.06598
+INFO:2026-02-20 16:04:23,296: Validation loss: 0.331, Dur loss: 0.721, F0 loss: 1.194
+
+
+
+INFO:2026-02-20 16:04:40,828: Epoch [4/20], Step [10/18], Loss: 0.28180, Disc Loss: 3.93140, Dur Loss: 0.75195, CE Loss: 0.03930, Norm Loss: 0.31466, F0 Loss: 1.23745, LM Loss: 1.06533, Gen Loss: 3.54996, Sty Loss: 0.00000, Diff Loss: 0.00000, DiscLM Loss: 0.00000, GenLM Loss: 0.00000, SLoss: 0.00000, S2S Loss: 0.26528, Mono Loss: 0.06975
+INFO:2026-02-20 16:04:57,157: Validation loss: 0.320, Dur loss: 0.705, F0 loss: 1.204
+
+
+
+INFO:2026-02-20 16:05:15,120: Epoch [5/20], Step [10/18], Loss: 0.27955, Disc Loss: 3.94512, Dur Loss: 0.53365, CE Loss: 0.02705, Norm Loss: 0.46285, F0 Loss: 1.04571, LM Loss: 1.20520, Gen Loss: 3.53784, Sty Loss: 0.00000, Diff Loss: 0.00000, DiscLM Loss: 0.00000, GenLM Loss: 0.00000, SLoss: 0.00000, S2S Loss: 0.17263, Mono Loss: 0.06142
+INFO:2026-02-20 16:05:30,653: Validation loss: 0.330, Dur loss: 0.677, F0 loss: 1.120
+
+
+
+INFO:2026-02-20 16:06:02,232: Epoch [6/20], Step [10/18], Loss: 0.29423, Disc Loss: 3.89345, Dur Loss: 0.65107, CE Loss: 0.03410, Norm Loss: 0.34513, F0 Loss: 0.83666, LM Loss: 1.55614, Gen Loss: 3.88559, Sty Loss: 0.00000, Diff Loss: 0.00000, DiscLM Loss: 0.00000, GenLM Loss: 0.00000, SLoss: 0.00000, S2S Loss: 0.07031, Mono Loss: 0.07213
+INFO:2026-02-20 16:06:20,833: Validation loss: 0.320, Dur loss: 0.688, F0 loss: 1.061
+
+
+
+INFO:2026-02-20 16:06:38,106: Epoch [7/20], Step [10/18], Loss: 0.27838, Disc Loss: 3.91850, Dur Loss: 0.69662, CE Loss: 0.03352, Norm Loss: 0.32209, F0 Loss: 1.11143, LM Loss: 1.39823, Gen Loss: 3.31776, Sty Loss: 0.00000, Diff Loss: 0.00000, DiscLM Loss: 0.00000, GenLM Loss: 0.00000, SLoss: 0.00000, S2S Loss: 0.12696, Mono Loss: 0.08750
+INFO:2026-02-20 16:06:54,557: Validation loss: 0.318, Dur loss: 0.726, F0 loss: 1.074
+
+
+
+INFO:2026-02-20 16:07:11,824: Epoch [8/20], Step [10/18], Loss: 0.25540, Disc Loss: 3.94166, Dur Loss: 0.78044, CE Loss: 0.03654, Norm Loss: 0.37093, F0 Loss: 1.09226, LM Loss: 1.29406, Gen Loss: 3.48408, Sty Loss: 0.00000, Diff Loss: 0.00000, DiscLM Loss: 0.00000, GenLM Loss: 0.00000, SLoss: 0.00000, S2S Loss: 0.12353, Mono Loss: 0.06805
+INFO:2026-02-20 16:07:27,747: Validation loss: 0.316, Dur loss: 0.692, F0 loss: 1.047
+
+
+
+INFO:2026-02-20 16:07:46,040: Epoch [9/20], Step [10/18], Loss: 0.32218, Disc Loss: 3.91639, Dur Loss: 0.74484, CE Loss: 0.03749, Norm Loss: 0.38889, F0 Loss: 1.78946, LM Loss: 1.37530, Gen Loss: 3.80295, Sty Loss: 0.00000, Diff Loss: 0.00000, DiscLM Loss: 0.00000, GenLM Loss: 0.00000, SLoss: 0.00000, S2S Loss: 0.15662, Mono Loss: 0.07389
+INFO:2026-02-20 16:08:01,708: Validation loss: 0.320, Dur loss: 0.672, F0 loss: 1.110
+
+
+
+INFO:2026-02-20 16:08:19,897: Epoch [10/20], Step [10/18], Loss: 0.23067, Disc Loss: 3.96865, Dur Loss: 0.55471, CE Loss: 0.02455, Norm Loss: 0.24950, F0 Loss: 0.98058, LM Loss: 0.99846, Gen Loss: 3.74487, Sty Loss: 0.00000, Diff Loss: 0.00000, DiscLM Loss: 0.00000, GenLM Loss: 0.00000, SLoss: 0.00000, S2S Loss: 0.04120, Mono Loss: 0.06964
+INFO:2026-02-20 16:08:35,788: Validation loss: 0.315, Dur loss: 0.706, F0 loss: 1.095
+
+
+
+INFO:2026-02-20 16:09:08,768: Epoch [11/20], Step [10/18], Loss: 0.25082, Disc Loss: 4.02019, Dur Loss: 0.75093, CE Loss: 0.03505, Norm Loss: 0.27388, F0 Loss: 0.78689, LM Loss: 1.04984, Gen Loss: 3.11733, Sty Loss: 0.08562, Diff Loss: 0.42706, DiscLM Loss: 0.00000, GenLM Loss: 0.00000, SLoss: 0.00000, S2S Loss: 0.15184, Mono Loss: 0.07041
+INFO:2026-02-20 16:09:28,119: Validation loss: 0.325, Dur loss: 0.654, F0 loss: 1.089
+
+
+
+INFO:2026-02-20 16:09:46,993: Epoch [12/20], Step [10/18], Loss: 0.26500, Disc Loss: 4.01623, Dur Loss: 0.68373, CE Loss: 0.03239, Norm Loss: 0.41122, F0 Loss: 0.68869, LM Loss: 1.45390, Gen Loss: 3.07884, Sty Loss: 0.05737, Diff Loss: 0.50909, DiscLM Loss: 0.00000, GenLM Loss: 0.00000, SLoss: 0.00000, S2S Loss: 0.16620, Mono Loss: 0.07111
+INFO:2026-02-20 16:10:04,131: Validation loss: 0.312, Dur loss: 0.699, F0 loss: 1.075
+
+
+
+INFO:2026-02-20 16:10:22,558: Epoch [13/20], Step [10/18], Loss: 0.28395, Disc Loss: 3.92492, Dur Loss: 0.38920, CE Loss: 0.01895, Norm Loss: 0.29813, F0 Loss: 0.79383, LM Loss: 1.19329, Gen Loss: 3.71493, Sty Loss: 0.08469, Diff Loss: 0.48157, DiscLM Loss: 0.00000, GenLM Loss: 0.00000, SLoss: 0.00000, S2S Loss: 0.04847, Mono Loss: 0.16779
+INFO:2026-02-20 16:10:39,802: Validation loss: 0.316, Dur loss: 0.668, F0 loss: 1.085
+
+
+
+INFO:2026-02-20 16:10:59,070: Epoch [14/20], Step [10/18], Loss: 0.25531, Disc Loss: 3.93965, Dur Loss: 0.44842, CE Loss: 0.02161, Norm Loss: 0.20345, F0 Loss: 0.60434, LM Loss: 1.46156, Gen Loss: 3.14462, Sty Loss: 0.06006, Diff Loss: 0.55645, DiscLM Loss: 0.00000, GenLM Loss: 0.00000, SLoss: 0.00000, S2S Loss: 0.05673, Mono Loss: 0.08787
+INFO:2026-02-20 16:11:15,814: Validation loss: 0.324, Dur loss: 0.677, F0 loss: 1.085
+
+
+
+INFO:2026-02-20 16:11:34,228: Epoch [15/20], Step [10/18], Loss: 0.27553, Disc Loss: 3.93208, Dur Loss: 0.57603, CE Loss: 0.02877, Norm Loss: 0.27358, F0 Loss: 0.79013, LM Loss: 1.32379, Gen Loss: 3.61370, Sty Loss: 0.06913, Diff Loss: 0.68319, DiscLM Loss: 0.00000, GenLM Loss: 0.00000, SLoss: 0.00000, S2S Loss: 0.03458, Mono Loss: 0.08056
+INFO:2026-02-20 16:11:51,583: Validation loss: 0.312, Dur loss: 0.672, F0 loss: 1.077
+
+
+
+INFO:2026-02-20 16:12:22,312: Epoch [16/20], Step [10/18], Loss: 0.27840, Disc Loss: 3.88371, Dur Loss: 0.52980, CE Loss: 0.02692, Norm Loss: 0.32358, F0 Loss: 1.00695, LM Loss: 1.32728, Gen Loss: 3.42259, Sty Loss: 0.04631, Diff Loss: 0.40937, DiscLM Loss: 0.00000, GenLM Loss: 0.00000, SLoss: 0.00000, S2S Loss: 0.09029, Mono Loss: 0.07225
+INFO:2026-02-20 16:12:43,118: Validation loss: 0.315, Dur loss: 0.662, F0 loss: 1.184
+
+
+
+INFO:2026-02-20 16:13:02,102: Epoch [17/20], Step [10/18], Loss: 0.25869, Disc Loss: 4.02340, Dur Loss: 0.67894, CE Loss: 0.03034, Norm Loss: 0.35246, F0 Loss: 1.25173, LM Loss: 1.15772, Gen Loss: 3.84855, Sty Loss: 0.05436, Diff Loss: 0.81935, DiscLM Loss: 0.00000, GenLM Loss: 0.00000, SLoss: 0.00000, S2S Loss: 0.03564, Mono Loss: 0.05572
+INFO:2026-02-20 16:13:19,531: Validation loss: 0.311, Dur loss: 0.674, F0 loss: 1.057
+
+
+
+INFO:2026-02-20 16:13:37,813: Epoch [18/20], Step [10/18], Loss: 0.24320, Disc Loss: 3.97153, Dur Loss: 0.54914, CE Loss: 0.02790, Norm Loss: 0.51885, F0 Loss: 1.57809, LM Loss: 1.05326, Gen Loss: 3.37339, Sty Loss: 0.04930, Diff Loss: 0.16557, DiscLM Loss: 0.00000, GenLM Loss: 0.00000, SLoss: 0.00000, S2S Loss: 0.09098, Mono Loss: 0.06797
+INFO:2026-02-20 16:13:55,224: Validation loss: 0.306, Dur loss: 0.638, F0 loss: 1.100
+
+
+
+INFO:2026-02-20 16:14:14,055: Epoch [19/20], Step [10/18], Loss: 0.25144, Disc Loss: 4.01843, Dur Loss: 0.48272, CE Loss: 0.02283, Norm Loss: 0.34260, F0 Loss: 0.77554, LM Loss: 1.11791, Gen Loss: 3.71230, Sty Loss: 0.05091, Diff Loss: 0.25238, DiscLM Loss: 0.00000, GenLM Loss: 0.00000, SLoss: 0.00000, S2S Loss: 0.03949, Mono Loss: 0.06420
+INFO:2026-02-20 16:14:31,041: Validation loss: 0.309, Dur loss: 0.651, F0 loss: 1.026
+
+
+
+INFO:2026-02-20 16:14:50,356: Epoch [20/20], Step [10/18], Loss: 0.25423, Disc Loss: 3.93868, Dur Loss: 0.62896, CE Loss: 0.02760, Norm Loss: 0.26297, F0 Loss: 0.62272, LM Loss: 1.21527, Gen Loss: 3.57202, Sty Loss: 0.05227, Diff Loss: 0.30603, DiscLM Loss: 0.00000, GenLM Loss: 0.00000, SLoss: 0.00000, S2S Loss: 0.04638, Mono Loss: 0.04527
+INFO:2026-02-20 16:15:06,662: Validation loss: 0.321, Dur loss: 0.646, F0 loss: 1.024
+
+
+

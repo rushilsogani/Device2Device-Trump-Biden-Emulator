@@ -1,0 +1,12 @@
+wavs/Biden_71.wav|mˈoːɹ pˈiːpəl hæv hˈɛlθ kˈɛɹ tədˈeɪ ɪn ɐmˈɛɹɪkə ðɐn ˈɛvɚ bᵻfˈoːɹ.|0
+wavs/Biden_103.wav|maɪ fˈɛloʊ ɐmˈɛɹɪkənz, ɪts bˌɪn ðə pɹˈɪvᵻlɪdʒ ʌv maɪ lˈaɪf tə sˈɜːv ðɪs nˈeɪʃən fɔːɹ ˌoʊvɚ fˈɪfti jˈɪɹz.|0
+wavs/Biden_77.wav|bˈoːɹdɚ kɹˈɔsɪŋz ɑːɹ lˈoʊɚ tədˈeɪ ðɐn wɛn ðə pɹˈiːviəs ɐdmˌɪnɪstɹˈeɪʃən lˈɛft ˈɑːfɪs.|0
+wavs/Biden_64.wav|wˈeɪdʒᵻz ɑːɹ ˈʌp. ɪnflˈeɪʃən kəntˈɪnjuːz tə kˈʌm dˈaʊn.|0
+wavs/Biden_29.wav|maɪ lˈiːdɚʃˌɪp ɪnðə wˈɜːld, maɪ vˈɪʒən fɔːɹ ɐmˈɛɹɪkəz fjˈuːtʃɚ, ˈɔːl mˈɛɹɪɾᵻd ɐ sˈɛkənd tˈɜːm.|0
+wavs/Biden_27.wav|juː nˈoʊ, ɪn ɹˈiːsənt wˈiːks, ɪts bɪkˌʌm klˈɪɹ tə mˌiː ðæt aɪ nˈiːd tə juːnˈaɪt maɪ pˈɑːɹɾi ɪn ðɪs kɹˈɪɾɪkəl ɛndˈɛvɚ.|0
+wavs/Biden_107.wav|wɪɹ ɐ nˈeɪʃən ʌv pɹˈɑːmɪs ænd pˌɑːsəbˈɪlᵻɾiz, ʌv dɹˈiːmɚz ænd dˈuːɚz, ʌv ˈɔːɹdɪnˌɛɹi ɐmˈɛɹɪkənz dˌuːɪŋ ɛkstɹˈoːɹdɪnˌɛɹi θˈɪŋz.|0
+wavs/Biden_118.wav|sˌoʊ lˈɛts ˈækt təɡˈɛðɚ, pɹɪzˈɜːv ˌaʊɚ dᵻmˈɑːkɹəsi.|0
+wavs/Biden_4.wav|ˈeɪbɹəhˌæm lˈɪŋkən, hˌuː ɪmplˈoːɹd ˌʌs tə ɹᵻdʒˈɛkt mˈælɪs,|0
+wavs/Biden_54.wav|wɪɹ ˈɔːlsoʊ wˈɜːkɪŋ ɚɹˈaʊnd ðə klˈɑːk tə bɹˈɪŋ hˈoʊm ɐmˈɛɹɪkənz bˌiːɪŋ ʌndʒˈʌstli dɪtˈeɪnd ˈɔːl ɚɹˈaʊnd ðə wˈɜːld.|0
+wavs/Biden_75.wav|tədˈeɪ, ðə vˈaɪələnt kɹˈaɪm ɹˈeɪt ɪz æɾə fˈɪftijˈɪɹ lˈoʊ.|0
+wavs/Biden_11.wav|ɪts ɐbˈaʊt juː, jʊɹ fˈæmɪliz, jʊɹ fjˈuːtʃɚz.|0

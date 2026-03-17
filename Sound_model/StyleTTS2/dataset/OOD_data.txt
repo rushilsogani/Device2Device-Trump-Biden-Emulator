@@ -1,0 +1,13 @@
+wavs/Biden_69.wav|wiː fˈaɪnəli bˈiːt bˈɪɡ fˈɑːɹmə ˈæftɚɹ ˈɔːl ðiːz jˈɪɹz tə lˈoʊɚ ðə kˈɔst ʌv pɹɪskɹˈɪpʃən dɹˈʌɡz fɔːɹ sˈiːnjɚz.|0
+wavs/Biden_112.wav|hˈɪstɚɹi ɪz ɪn jʊɹ hˈændz. ðə pˈaʊɚɹ ɪz ɪn jʊɹ hˈændz.|0
+wavs/Biden_86.wav|ðæt aɪdˈiə ɪz ðæt wiː hˈoʊld ðiːz tɹˈuːθs təbi sˈɛlfˈɛvɪdənt.|0
+wavs/Biden_13.wav|ænd aɪ nˈɛvɚ hˈæv.|0
+wavs/Biden_117.wav|ænd ðɛɹz sˈɪmpli nˈʌθɪŋ, nˈʌθɪŋ bᵻjˌɔnd ˌaʊɚ kəpˈæsᵻɾi wɛn wiː dˈuː ɪt təɡˈɛðɚ.|0
+wavs/Biden_17.wav|wiː hæv tə dᵻsˈaɪd, dˈuː wiː stˈɪl bᵻlˈiːv ɪn ˈɑːnɪsti, dˈiːsənsi, ɹᵻspˈɛkt, fɹˈiːdəm, dʒˈʌstɪs, ænd dᵻmˈɑːkɹəsi?|0
+wavs/Biden_28.wav|aɪ bᵻlˈiːv, aɪ ɹˈɛkən æz pɹˈɛzɪdənt,|0
+wavs/Biden_31.wav|ðæt ɪŋklˈuːdz pˈɜːsənəl æmbˈɪʃən.|0
+wavs/Biden_35.wav|ðɛɹz ˈɔːlsoʊ ɐ tˈaɪm ænd ɐ plˈeɪs fɔːɹ nˈuː vˈɔɪsᵻz, fɹˈɛʃ vˈɔɪsᵻz, jˈɛs, jˈʌŋɡɚ vˈɔɪsᵻz.|0
+wavs/Biden_94.wav|aɪd lˈaɪk tə θˈæŋk ˌaʊɚ ɡɹˈeɪt vˈaɪs pɹˈɛzɪdənt kæmˈɑːlə hˈæɹɪs.|0
+wavs/Biden_3.wav|dʒˈɔːɹdʒ wˈɑːʃɪŋtən ʃˈoʊd ˌʌs pɹˈɛzɪdənts ɑːɹ nˌɑːt kˈɪŋz.|0
+wavs/Biden_14.wav|aɪv mˌeɪd ɪt klˈɪɹ ðæt aɪ bᵻlˈiːv ɐmˈɛɹɪkə ɪz æɾ ɐn ɪnflˈɛkʃən pˈɔɪnt.|0
+wavs/Biden_81.wav|aɪ ɹˈæn fɔːɹ pɹˈɛzɪdənt fˈoːɹ jˈɪɹz ɐɡˈoʊ bɪkˈʌz aɪ bᵻlˈiːvd ænd stˈɪl dˈuː ðætðə sˈoʊl ʌv ɐmˈɛɹɪkə wʌz æt stˈeɪk.|0
